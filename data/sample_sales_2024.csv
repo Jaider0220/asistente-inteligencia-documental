@@ -1,0 +1,21 @@
+quarter,product,region,sales_usd,units_sold,growth_pct,notes
+Q1 2024,Analytics Pro,North America,1250000,842,12.3,Strong enterprise adoption driven by AI features
+Q1 2024,Analytics Pro,Europe,870000,610,8.7,Slower growth due to GDPR compliance updates
+Q1 2024,Analytics Pro,LATAM,310000,287,21.5,Emerging market expansion exceeding targets
+Q1 2024,DataSync,North America,540000,1203,5.2,Mature product with stable recurring revenue
+Q1 2024,DataSync,Europe,420000,950,3.1,Competition from open-source alternatives impacting growth
+Q2 2024,Analytics Pro,North America,1480000,998,18.4,Record quarter following new ML module launch
+Q2 2024,Analytics Pro,Europe,910000,641,4.6,Recovery after compliance updates resolved
+Q2 2024,Analytics Pro,LATAM,390000,361,25.8,Partnership with regional distributor boosted sales
+Q2 2024,DataSync,North America,580000,1291,7.4,Upsell campaign to existing customers successful
+Q2 2024,DataSync,Europe,460000,1040,9.5,New pricing tier attracted mid-market segment
+Q3 2024,Analytics Pro,North America,1620000,1090,9.5,Seasonal slowdown partially offset by government contracts
+Q3 2024,Analytics Pro,Europe,1050000,738,15.4,Largest European quarter on record
+Q3 2024,Analytics Pro,LATAM,450000,417,15.4,Brazil and Mexico driving regional growth
+Q3 2024,DataSync,North America,610000,1358,5.2,Stable growth; churn reduced to 2.1%
+Q3 2024,DataSync,Europe,510000,1156,10.9,Cloud migration deals added to pipeline
+Q4 2024,Analytics Pro,North America,1900000,1280,17.3,Year-end enterprise deals closed ahead of forecast
+Q4 2024,Analytics Pro,Europe,1200000,845,14.3,Strong finish; annual contracts renewed at 94% rate
+Q4 2024,Analytics Pro,LATAM,520000,482,15.6,Full-year LATAM revenue up 78% YoY
+Q4 2024,DataSync,North America,720000,1602,18.0,Integration with Analytics Pro driving bundle sales
+Q4 2024,DataSync,Europe,590000,1338,15.7,Highest-ever European DataSync quarter
